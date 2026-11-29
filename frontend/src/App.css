@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.app {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fc;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  color: #5636d9;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #5636d9;
+}
+
+button {
+  cursor: pointer;
+}
+
+.login-btn {
+  padding: 10px 22px;
+  background-color: #5636d9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.login-btn:hover,
+.explore-btn:hover,
+.giveaway-card button:hover {
+  background-color: #4025b5;
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 120px 20px;
+  background-color: #eeeaff;
+}
+
+.hero-section h1 {
+  font-size: 42px;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.hero-section p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.explore-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: #5636d9;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* Giveaways Section */
+.giveaways-section {
+  text-align: center;
+  padding: 80px 8%;
+  background-color: white;
+  scroll-margin-top: 20px;
+}
+
+.giveaways-section h2,
+.about-section h2,
+.contact-section h2 {
+  font-size: 32px;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.section-description {
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.giveaway-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.giveaway-card {
+  background-color: #f8f9fc;
+  padding: 30px 25px;
+  width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.giveaway-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.giveaway-card p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.giveaway-card .cost {
+  color: #5636d9;
+  font-weight: bold;
+}
+
+.giveaway-card button {
+  padding: 11px 20px;
+  background-color: #5636d9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+/* About Section */
+.about-section {
+  text-align: center;
+  padding: 80px 15%;
+  background-color: #eeeaff;
+}
+
+.about-section p,
+.contact-section p {
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Contact Section */
+.contact-section {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: white;
+}
+
+.contact-section a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #5636d9;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 22px;
+  background-color: #222;
+  color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .navbar nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-section {
+    padding: 80px 15px;
+  }
+
+  .hero-section h1 {
+    font-size: 30px;
+  }
+
+  .giveaway-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .giveaway-card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .about-section {
+    padding: 60px 20px;
+  }
+}
