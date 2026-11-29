@@ -1,16 +1,73 @@
-# React + Vite
+VELOOP Rewards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive rewards and giveaways platform built using React.js and Vite.
 
-Currently, two official plugins are available:
+About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+VELOOP Rewards is a web-based platform that showcases exciting giveaways and rewards. Users can explore available giveaways and view reward information through a simple and responsive interface.
 
-## React Compiler
+Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive homepage design
+- Navigation bar
+- Hero section
+- Giveaway cards
+- Reward entry cost information
+- About section
+- Contact section
+- Basic navigation and button interactions
 
-## Expanding the ESLint configuration
+Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+
+Project Structure
+
+VELOOP-Rewards/
+└── frontend/
+    ├── public/
+    ├── src/
+    │   ├── assets/
+    │   ├── App.jsx
+    │   ├── App.css
+    │   ├── index.css
+    │   └── main.jsx
+    ├── index.html
+    ├── package.json
+    └── README.md
+
+Installation and Setup
+
+1. Clone the repository:
+
+git clone https://github.com/gaikwadshreya10/VELOOP-Rewards.git
+
+2. Navigate to the frontend folder:
+
+cd VELOOP-Rewards/frontend
+
+3. Install dependencies:
+
+npm install
+
+4. Start the development server:
+
+npm run dev
+
+5. Open the local URL displayed in the terminal.
+
+Current Project Status
+
+The initial homepage prototype has been developed. Additional features, backend integration, and deployment are pending.
+
+Developer
+
+Shreya Gaikwad
+
+---
+
+This project is being developed as part of the VELOOP Rewards Internship.
